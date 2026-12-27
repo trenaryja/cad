@@ -30,16 +30,16 @@
 		"replicad": "^1.0.1",
 		"replicad-opencascadejs": "^1.0.0",
 		"replicad-threejs-helper": "^1.0.0",
-		"three": "^0.185.1"
+		"three": "^0.188.0"
 	},
 	"devDependencies": {
-		"@rolldown/plugin-babel": "^0.2.3",
+		"@rolldown/plugin-babel": "^0.3.0",
 		"@tailwindcss/vite": "^4.3.3",
-		"@trenaryja/config": "^0.0.8",
+		"@trenaryja/config": "^0.5.0",
 		"@types/cli-progress": "^3.11.6",
 		"@types/react": "^19.2.18",
 		"@types/react-dom": "^19.2.7",
-		"@types/three": "^0.185.4",
+		"@types/three": "^0.188.0",
 		"@vitejs/plugin-react": "^6.0.5",
 		"babel-plugin-react-compiler": "^1.0.0",
 		"daisyui": "^5.7.28",
